@@ -1,0 +1,545 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Eclipse — comunidade privada para amigos." />
+  <title>Eclipse — Nossa comunidade</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css?v=5" />
+</head>
+<body>
+  <div class="stars" aria-hidden="true"></div>
+
+  <header class="topbar" id="publicHeader">
+    <a class="brand" href="#inicio" aria-label="Eclipse, página inicial">
+      <span class="brand-mark">
+        <span class="moon"></span>
+      </span>
+      <span>
+        <strong>Eclipse</strong>
+        <small>entre amigos</small>
+      </span>
+    </a>
+
+    <nav class="public-nav" aria-label="Navegação principal">
+      <a href="#sobre">Nossa história</a>
+      <a href="#equipe">Equipe</a>
+    </nav>
+
+    <div class="top-actions">
+      <button class="button ghost" data-open="requestModal">Solicitar participação</button>
+      <button class="button primary" data-open="loginModal">Entrar</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="landing" id="publicView">
+      <div class="hero" id="inicio">
+        <div class="hero-copy">
+          <span class="eyebrow">COMUNIDADE PRIVADA</span>
+          <h1>Um espaço só nosso, onde cada memória continua viva.</h1>
+          <p>
+            O Eclipse reúne histórias, encontros, aniversários e aqueles momentos
+            que só fazem sentido para quem viveu junto.
+          </p>
+          <div class="hero-actions">
+            <button class="button primary large" data-open="loginModal">Entrar na comunidade</button>
+            <button class="button soft large" data-open="requestModal">Criar meu perfil</button>
+          </div>
+          <div class="member-proof">
+            <div class="avatar-stack" aria-hidden="true">
+              <span>M</span><span>R</span><span>J</span><span>MD</span><span>JM</span><span>S</span>
+            </div>
+            <p><strong>6 membros iniciais</strong><br>Preparado para crescer até 25 amigos.</p>
+          </div>
+        </div>
+
+        <div class="hero-card" aria-label="Prévia da comunidade">
+          <div class="orbit orbit-one"></div>
+          <div class="orbit orbit-two"></div>
+          <div class="eclipse-visual">
+            <div class="sun"></div>
+            <div class="shadow"></div>
+          </div>
+          <div class="floating-card fc-one">
+            <span class="mini-icon">🎉</span>
+            <div><small>Próximo encontro</small><strong>Noite do Eclipse</strong></div>
+          </div>
+          <div class="floating-card fc-two">
+            <span class="mini-icon">📸</span>
+            <div><small>Álbum novo</small><strong>Momentos de 2026</strong></div>
+          </div>
+        </div>
+      </div>
+
+      <section class="memory-showcase" id="sobre">
+        <div class="section-heading light-heading reveal">
+          <span class="eyebrow">FOTOS E INFORMAÇÕES</span>
+          <h2>Momentos que contam a nossa história.</h2>
+          <p>As imagens abaixo são espaços de demonstração e podem ser substituídas pelas fotos verdadeiras do grupo.</p>
+        </div>
+
+        <div class="memory-layout">
+          <figure class="memory-photo photo-main reveal">
+            <div class="photo-placeholder"><span>📸</span><strong>Foto principal do grupo</strong></div>
+            <figcaption>O começo de várias histórias</figcaption>
+          </figure>
+          <figure class="memory-photo photo-small photo-a reveal">
+            <div class="photo-placeholder"><span>🎉</span><strong>Encontros</strong></div>
+            <figcaption>Comemorações e noites especiais</figcaption>
+          </figure>
+          <figure class="memory-photo photo-small photo-b reveal">
+            <div class="photo-placeholder"><span>🧳</span><strong>Viagens</strong></div>
+            <figcaption>Lugares que conhecemos juntos</figcaption>
+          </figure>
+          <article class="memory-info reveal">
+            <span class="eyebrow">ECLIPSE</span>
+            <h3>Nosso espaço, nossas histórias.</h3>
+            <p>Uma comunidade privada para compartilhar fotos, organizar encontros, lembrar aniversários e manter todo mundo conectado.</p>
+            <ul>
+              <li>Acesso somente por aprovação</li>
+              <li>Conteúdo exclusivo para membros</li>
+              <li>Estrutura preparada para até 25 amigos</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <section class="leadership-section" id="equipe">
+        <div class="section-heading centered reveal">
+          <span class="eyebrow">QUEM CUIDA DO ECLIPSE</span>
+          <h2>A equipe da comunidade</h2>
+          <p>Quatro pessoas com funções diferentes para manter o espaço organizado.</p>
+        </div>
+        <div class="leadership-grid">
+          <article class="leader-card leader-high reveal motion-card" tabindex="0"><span class="leader-glow"></span>
+            <div class="leader-avatar">M</div>
+            <small>OWNER</small>
+            <h3>MARIA</h3>
+          </article>
+          <article class="leader-card leader-high reveal motion-card" tabindex="0"><span class="leader-glow"></span>
+            <div class="leader-avatar">R</div>
+            <small>SUB-DONO</small>
+            <h3>RANISSON</h3>
+          </article>
+          <article class="leader-card leader-low reveal motion-card" tabindex="0"><span class="leader-glow"></span>
+            <div class="leader-avatar">J</div>
+            <small>ADM</small>
+            <h3>JU</h3>
+          </article>
+          <article class="leader-card leader-low reveal motion-card" tabindex="0"><span class="leader-glow"></span>
+            <div class="leader-avatar">MD</div>
+            <small>DEVELOPER</small>
+            <h3>MUDINHO</h3>
+          </article>
+        </div>
+      </section>
+    </section>
+
+    <section class="app-shell hidden" id="privateView">
+      <aside class="sidebar">
+        <a class="brand sidebar-brand" href="#" data-page="home">
+          <span class="brand-mark"><span class="moon"></span></span>
+          <span><strong>Eclipse</strong><small>área privada</small></span>
+        </a>
+
+        <nav class="side-nav" aria-label="Área privada">
+          <button class="nav-item active" data-page="home"><span>⌂</span>Início</button>
+          <button class="nav-item" data-page="channel"><span>◈</span>Canal Eclipse</button>
+          <button class="nav-item" data-page="wall"><span>✦</span>Mural</button>
+          <button class="nav-item" data-page="friends"><span>♙</span>Amigos</button>
+          <button class="nav-item" data-page="gallery"><span>▧</span>Fotos e vídeos</button>
+          <button class="nav-item" data-page="events"><span>◷</span>Eventos</button>
+          <button class="nav-item" data-page="birthdays"><span>♢</span>Aniversários</button>
+          <button class="nav-item" data-page="history"><span>↟</span>Nossa história</button>
+          <button class="nav-item" data-page="polls"><span>✓</span>Enquetes</button>
+          <button class="nav-item" data-page="rules"><span>⚑</span>Regras</button>
+          <button class="nav-item" data-page="profile"><span>◉</span>Meu perfil</button>
+          <button class="nav-item approval-only hidden" data-page="requests"><span>✓</span>Pedidos de entrada <b class="nav-count hidden" id="navRequestCount">0</b></button>
+          <button class="nav-item dev-only hidden" data-page="dev"><span>⌘</span>Área DEV</button>
+        </nav>
+
+        <div class="sidebar-footer">
+          <button class="mini-link" data-open="privacyModal">Privacidade</button>
+          <button class="mini-link" data-open="termsModal">Termos</button>
+          <button class="logout-button" id="logoutButton">Sair</button>
+        </div>
+      </aside>
+
+      <div class="app-content">
+        <header class="mobile-appbar">
+          <button class="icon-button" id="menuButton" aria-label="Abrir menu">☰</button>
+          <strong>Eclipse</strong>
+          <button class="avatar-button" data-page="profile" id="mobileAvatar">M</button>
+        </header>
+
+        <div class="content-wrap">
+          <section class="app-page active" data-section="home">
+            <div class="welcome-panel">
+              <div>
+                <span class="eyebrow">BEM-VINDO DE VOLTA</span>
+                <h1 id="welcomeTitle">Olá!</h1>
+                <p>Veja o que está acontecendo no nosso grupo.</p>
+              </div>
+              <div class="user-chip">
+                <div class="user-avatar" id="headerAvatar">M</div>
+                <div><strong id="headerName">Membro</strong><small id="headerRole">Membro</small></div>
+              </div>
+            </div>
+
+            <div class="dashboard-grid">
+              <article class="stat-card actionable-card" data-page="friends" role="button" tabindex="0"><small>Membros</small><strong id="memberCount">6</strong><span>de 25 vagas iniciais</span><b class="card-arrow">→</b></article>
+              <article class="stat-card actionable-card" data-page="events" role="button" tabindex="0"><small>Próximo encontro</small><strong>17 AGO</strong><span>Noite do Eclipse</span><b class="card-arrow">→</b></article>
+              <article class="stat-card actionable-card" data-page="birthdays" role="button" tabindex="0"><small>Aniversariante</small><strong>JU</strong><span>12 de setembro</span><b class="card-arrow">→</b></article>
+              <article class="stat-card actionable-card" data-page="polls" role="button" tabindex="0"><small>Enquete aberta</small><strong>1</strong><span>Vote no próximo passeio</span><b class="card-arrow">→</b></article>
+            </div>
+
+            <div class="two-column">
+              <div class="panel">
+                <div class="panel-title"><div><span class="eyebrow">CANAL</span><h2>Novidades do Eclipse</h2></div><button class="text-button" data-page="channel">Abrir canal</button></div>
+                <div id="homePosts"></div>
+              </div>
+              <div class="panel">
+                <div class="panel-title"><div><span class="eyebrow">AGENDA</span><h2>Próximos momentos</h2></div></div>
+                <div class="event-mini"><div class="date-box"><strong>17</strong><span>AGO</span></div><div><strong>Noite do Eclipse</strong><small>19h30 · Local a confirmar</small></div></div>
+                <div class="event-mini"><div class="date-box"><strong>12</strong><span>SET</span></div><div><strong>Aniversário da Ju</strong><small>Dia inteiro · Mensagens abertas</small></div></div>
+                <div class="event-mini"><div class="date-box"><strong>04</strong><span>OUT</span></div><div><strong>Churrasco do grupo</strong><small>12h · Área de lazer</small></div></div>
+              </div>
+            </div>
+          </section>
+
+          <section class="app-page channel-page" data-section="channel">
+            <div class="channel-hero">
+              <div>
+                <span class="eyebrow">SOMENTE PARA MEMBROS</span>
+                <h1>Canal Eclipse</h1>
+                <p>Todos os membros aprovados podem publicar. Todo mundo que faz parte consegue visualizar.</p>
+              </div>
+              <div class="channel-lock">🔒 <span>Acesso protegido</span></div>
+            </div>
+
+            <div class="channel-composer panel">
+              <div class="channel-composer-head">
+                <div class="user-avatar" id="channelAvatar">M</div>
+                <div><strong id="channelPublisher">Membro</strong><small>Compartilhe com toda a comunidade</small></div>
+              </div>
+              <input id="channelTitle" type="text" maxlength="80" placeholder="Título da publicação">
+              <textarea id="channelText" maxlength="700" placeholder="Escreva uma informação, aviso ou lembrança..."></textarea>
+              <div class="channel-upload">
+                <label for="channelImage">Adicionar foto</label>
+                <input id="channelImage" type="file" accept="image/*">
+                <small>Imagem opcional, até 1,5 MB.</small>
+              </div>
+              <button class="button primary" id="publishChannel">Publicar no canal</button>
+            </div>
+
+            <div class="channel-feed" id="channelFeed"></div>
+          </section>
+
+          <section class="app-page" data-section="wall">
+            <div class="page-header"><div><span class="eyebrow">COMUNIDADE</span><h1>Mural</h1><p>Compartilhe novidades, lembranças e momentos.</p></div></div>
+            <div class="composer panel">
+              <textarea id="postText" maxlength="500" placeholder="O que você quer compartilhar com o grupo?"></textarea>
+              <div class="composer-row">
+                <select id="postType" aria-label="Tipo da publicação">
+                  <option value="Novidade">Novidade</option>
+                  <option value="Lembrança">Lembrança</option>
+                  <option value="Foto">Foto</option>
+                  <option value="Aniversário">Aniversário</option>
+                </select>
+                <button class="button primary" id="publishPost">Publicar</button>
+              </div>
+            </div>
+            <div id="wallPosts" class="post-list"></div>
+          </section>
+
+          <section class="app-page" data-section="friends">
+            <div class="page-header"><div><span class="eyebrow">PESSOAS</span><h1>Amigos</h1><p>Quem já faz parte do Eclipse.</p></div><span class="capacity-badge">6 de 25 membros</span></div>
+            <div class="member-grid" id="memberGrid"></div>
+          </section>
+
+          <section class="app-page" data-section="gallery">
+            <div class="page-header"><div><span class="eyebrow">MEMÓRIAS</span><h1>Fotos e vídeos</h1><p>Álbuns organizados pelos melhores momentos.</p></div><button class="button primary" id="addGalleryButton">Enviar lembrança</button></div>
+            <div class="gallery-grid" id="galleryGrid"></div>
+          </section>
+
+          <section class="app-page" data-section="events">
+            <div class="page-header"><div><span class="eyebrow">AGENDA</span><h1>Eventos</h1><p>Organize encontros e confirme sua presença.</p></div><button class="button primary elevated-only hidden" id="createEventButton">Criar evento</button></div>
+            <div class="event-grid" id="eventGrid"></div>
+          </section>
+
+          <section class="app-page" data-section="birthdays">
+            <div class="page-header"><div><span class="eyebrow">CELEBRAÇÕES</span><h1>Aniversários</h1><p>Datas especiais de quem faz parte da nossa história.</p></div></div>
+            <div class="birthday-list" id="birthdayList"></div>
+          </section>
+
+          <section class="app-page" data-section="history">
+            <div class="page-header"><div><span class="eyebrow">NOSSA JORNADA</span><h1>História do grupo</h1><p>Uma linha do tempo feita de encontros e lembranças.</p></div></div>
+            <div class="timeline">
+              <article><span>2024</span><div><h3>O começo</h3><p>As primeiras conversas, encontros e histórias que deram origem ao grupo.</p></div></article>
+              <article><span>2025</span><div><h3>Mais perto</h3><p>O grupo cresceu, os encontros ficaram mais frequentes e a amizade mais forte.</p></div></article>
+              <article><span>2026</span><div><h3>Nasce o Eclipse</h3><p>O nosso espaço privado foi criado para guardar tudo o que vivemos juntos.</p></div></article>
+            </div>
+          </section>
+
+          <section class="app-page" data-section="polls">
+            <div class="page-header"><div><span class="eyebrow">DECISÕES</span><h1>Enquetes</h1><p>Todo mundo pode participar das escolhas do grupo.</p></div><button class="button primary elevated-only hidden">Nova enquete</button></div>
+            <div class="poll-card panel">
+              <span class="status open">ABERTA</span>
+              <h2>Onde será o próximo passeio?</h2>
+              <p>Escolha uma opção. O resultado aparece após o voto.</p>
+              <div class="poll-options" id="pollOptions">
+                <button data-option="Praia">Praia <span>3 votos</span></button>
+                <button data-option="Sítio">Sítio <span>1 voto</span></button>
+                <button data-option="Restaurante">Restaurante <span>1 voto</span></button>
+                <button data-option="Parque">Parque <span>0 votos</span></button>
+              </div>
+              <small id="pollFeedback">5 votos registrados</small>
+            </div>
+          </section>
+
+          <section class="app-page" data-section="rules">
+            <div class="page-header"><div><span class="eyebrow">CONVIVÊNCIA</span><h1>Regras da comunidade</h1><p>Para manter o Eclipse leve, seguro e respeitoso.</p></div></div>
+            <div class="rules-grid">
+              <article><strong>01</strong><h3>Respeito sempre</h3><p>Discussões são permitidas, ofensas não.</p></article>
+              <article><strong>02</strong><h3>Privacidade</h3><p>O que é publicado aqui não deve sair do grupo.</p></article>
+              <article><strong>03</strong><h3>Consentimento</h3><p>Peça autorização antes de publicar fotos sensíveis.</p></article>
+              <article><strong>04</strong><h3>Entrada aprovada</h3><p>Ninguém entra sem aprovação da administração.</p></article>
+              <article><strong>05</strong><h3>Ambiente leve</h3><p>Evite conteúdos ofensivos ou que causem constrangimento.</p></article>
+              <article><strong>06</strong><h3>Responsabilidade</h3><p>Cada membro responde pelo conteúdo que publica.</p></article>
+            </div>
+          </section>
+
+          <section class="app-page" data-section="profile">
+            <div class="page-header"><div><span class="eyebrow">MINHA CONTA</span><h1>Meu perfil</h1><p>Atualize seus dados e preferências.</p></div></div>
+            <form class="profile-form panel" id="profileForm">
+              <div class="profile-top">
+                <div class="large-avatar" id="profileAvatar">M</div>
+                <div><h2 id="profileDisplayName">Membro</h2><span class="role-badge" id="profileRole">Membro</span></div>
+              </div>
+              <div class="form-grid">
+                <label>Nome<input id="profileName" type="text"></label>
+                <label>Apelido<input id="profileNickname" type="text"></label>
+                <label>Aniversário<input id="profileBirthday" type="date"></label>
+                <label>Cidade<input id="profileCity" type="text"></label>
+                <label class="wide">Pequena apresentação<textarea id="profileBio" maxlength="240"></textarea></label>
+                <label class="wide">Rede social opcional<input id="profileSocial" type="text" placeholder="@usuario"></label>
+              </div>
+              <button class="button primary" type="submit">Salvar alterações</button>
+            </form>
+          </section>
+
+          <section class="app-page" data-section="requests">
+            <div class="page-header">
+              <div>
+                <span class="eyebrow">ACESSO RESTRITO</span>
+                <h1>Pedidos de entrada</h1>
+                <p>Somente pessoas com cargo ADM ou DEVELOPER conseguem visualizar e aprovar esta área.</p>
+              </div>
+              <span class="approval-role-chip">ADM + DEV</span>
+            </div>
+
+            <div class="dashboard-grid">
+              <article class="stat-card motion-card"><small>Pendentes</small><strong id="requestCount">0</strong><span>aguardando análise</span></article>
+              <article class="stat-card motion-card"><small>Aprovados</small><strong id="approvedCount">0</strong><span>contas criadas</span></article>
+              <article class="stat-card motion-card"><small>Capacidade</small><strong id="availableCount">19</strong><span>vagas disponíveis</span></article>
+              <article class="stat-card motion-card"><small>Acesso</small><strong>ADM</strong><span>e DEVELOPER</span></article>
+            </div>
+
+            <div class="approval-layout">
+              <div class="panel approval-panel">
+                <div class="panel-title">
+                  <div><span class="eyebrow">NOVOS PEDIDOS</span><h2>Solicitações pendentes</h2></div>
+                </div>
+                <div id="requestList"></div>
+              </div>
+
+              <div class="panel approval-panel">
+                <div class="panel-title">
+                  <div><span class="eyebrow">LIBERADOS</span><h2>Membros aprovados</h2></div>
+                </div>
+                <div id="approvedMemberList"></div>
+              </div>
+            </div>
+          </section>
+
+          <section class="app-page" data-section="dev">
+            <div class="page-header"><div><span class="eyebrow">MANUTENÇÃO</span><h1>Área DEV</h1><p>Ferramentas e informações técnicas do Eclipse.</p></div></div>
+            <div class="rules-grid">
+              <article><strong>UI</strong><h3>Interface responsiva</h3><p>Layout otimizado para celular e computador.</p></article>
+              <article><strong>DB</strong><h3>Dados locais</h3><p>Este protótipo usa armazenamento local do navegador.</p></article>
+              <article><strong>SEC</strong><h3>Produção segura</h3><p>Conecte autenticação e banco de dados antes de publicar de verdade.</p></article>
+              <article><strong>25</strong><h3>Escalabilidade inicial</h3><p>Estrutura visual preparada para até 25 membros.</p></article>
+            </div>
+          </section>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="public-footer" id="publicFooter">
+    <div class="brand">
+      <span class="brand-mark"><span class="moon"></span></span>
+      <span><strong>Eclipse</strong><small>nosso espaço, nossas histórias</small></span>
+    </div>
+    <p>Comunidade privada · Acesso somente por aprovação</p>
+    <div><button class="mini-link" data-open="privacyModal">Privacidade</button><button class="mini-link" data-open="termsModal">Termos</button></div>
+  </footer>
+
+
+  <div class="modal-backdrop hidden" id="albumModal">
+    <div class="modal album-modal">
+      <button class="modal-close" data-close aria-label="Fechar">×</button>
+      <span class="eyebrow">ÁLBUM PRIVADO</span>
+      <div class="album-modal-heading">
+        <div>
+          <h2 id="albumModalTitle">Álbum</h2>
+          <p id="albumModalDescription">Fotos e vídeos compartilhados pelos membros.</p>
+        </div>
+        <span class="album-total" id="albumModalCount">0 itens</span>
+      </div>
+
+      <div class="album-controls">
+        <label>
+          Escolher álbum
+          <select id="albumSelect"></select>
+        </label>
+        <label>
+          Legenda
+          <input id="albumCaption" type="text" maxlength="100" placeholder="Escreva uma legenda opcional">
+        </label>
+        <label class="album-file-label">
+          Foto ou vídeo
+          <input id="albumFile" type="file" accept="image/*,video/*">
+        </label>
+        <button class="button primary" id="saveAlbumItem" type="button">Adicionar ao álbum</button>
+      </div>
+
+      <div class="album-items-grid" id="albumItemsGrid"></div>
+    </div>
+  </div>
+
+
+  <div class="modal-backdrop hidden" id="approveRequestModal">
+    <div class="modal approval-modal">
+      <button class="modal-close" data-close aria-label="Fechar">×</button>
+      <span class="eyebrow">CRIAR ACESSO</span>
+      <h2>Aprovar novo membro</h2>
+      <p>Defina uma senha temporária. Depois da aprovação, a pessoa poderá entrar usando o e-mail enviado no pedido.</p>
+
+      <div class="approval-person">
+        <div class="large-avatar" id="approveAvatar">NM</div>
+        <div>
+          <strong id="approveName">Novo membro</strong>
+          <small id="approveEmail">email@exemplo.com</small>
+        </div>
+      </div>
+
+      <label>Senha temporária
+        <div class="password-field">
+          <input id="approvePassword" type="password" minlength="6" placeholder="Mínimo de 6 caracteres">
+          <button type="button" id="toggleApprovePassword">Mostrar</button>
+        </div>
+      </label>
+
+      <div class="approval-modal-actions">
+        <button class="button soft" type="button" data-close>Cancelar</button>
+        <button class="button primary" type="button" id="confirmApproval">Aprovar e criar conta</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal-backdrop hidden" id="loginModal">
+    <div class="modal">
+      <button class="modal-close" data-close aria-label="Fechar">×</button>
+      <span class="eyebrow">ACESSO PRIVADO</span>
+      <h2>Entrar no Eclipse</h2>
+      <p>Informe seu e-mail autorizado e sua senha.</p>
+      <form id="loginForm">
+        <label>E-mail<input type="email" id="loginEmail" placeholder="seuemail@exemplo.com" required></label>
+        <label>Senha
+          <div class="password-field">
+            <input type="password" id="loginPassword" placeholder="••••••••" required autocomplete="current-password">
+            <button type="button" id="togglePassword" aria-label="Mostrar ou esconder senha">Mostrar</button>
+          </div>
+        </label>
+        <label class="check-row"><input type="checkbox" id="keepConnected"> Manter conectado</label>
+        <button class="button primary full" type="submit">Entrar</button>
+        <button class="text-button full" type="button" id="forgotPassword">Esqueci minha senha</button>
+      </form>
+    </div>
+  </div>
+
+  <div class="modal-backdrop hidden" id="requestModal">
+    <div class="modal">
+      <button class="modal-close" data-close aria-label="Fechar">×</button>
+      <span class="eyebrow">NOVO MEMBRO</span>
+      <h2>Solicitar participação</h2>
+      <p>Seu pedido será analisado por uma pessoa com cargo ADM ou DEVELOPER.</p>
+      <form id="requestForm">
+        <label>Nome completo<input type="text" id="requestName" required></label>
+        <label>E-mail<input type="email" id="requestEmail" required></label>
+        <label>Quem convidou você?<input type="text" id="requestInvite" required></label>
+        <label>Mensagem<textarea id="requestMessage" maxlength="240" placeholder="Conte rapidamente por que deseja participar."></textarea></label>
+        <label class="check-row"><input type="checkbox" required> Li e aceito os Termos e a Política de Privacidade.</label>
+        <button class="button primary full" type="submit">Enviar solicitação</button>
+      </form>
+    </div>
+  </div>
+
+  <div class="modal-backdrop hidden" id="privacyModal">
+    <div class="modal legal-modal">
+      <button class="modal-close" data-close aria-label="Fechar">×</button>
+      <span class="eyebrow">CANAL 01</span>
+      <h2>Política de Privacidade</h2>
+      <div class="legal-text">
+        <h3>1. Finalidade</h3>
+        <p>O Eclipse utiliza os dados dos membros apenas para identificação, acesso à comunidade, organização de eventos, aniversários e comunicação interna.</p>
+        <h3>2. Dados coletados</h3>
+        <p>Podem ser coletados nome, apelido, e-mail, foto, aniversário, cidade, apresentação, publicações, comentários e confirmações de presença.</p>
+        <h3>3. Acesso</h3>
+        <p>Perfis, fotos, publicações e eventos são destinados exclusivamente aos membros aprovados. Visitantes não autorizados não devem visualizar esse conteúdo.</p>
+        <h3>4. Administração</h3>
+        <p>Maria e Ranisson podem analisar pedidos de entrada, moderar conteúdo e bloquear acessos quando houver descumprimento das regras.</p>
+        <h3>5. Direitos dos membros</h3>
+        <p>Cada membro pode solicitar correção ou exclusão dos próprios dados e conteúdos, respeitando registros necessários para segurança e moderação.</p>
+        <h3>6. Segurança</h3>
+        <p>Em uma publicação real, o site deverá usar autenticação segura, conexão HTTPS, banco de dados protegido e controle de permissões no servidor.</p>
+        <h3>7. Contato</h3>
+        <p>Dúvidas sobre privacidade devem ser enviadas pelo formulário “Fale com o administrador”.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal-backdrop hidden" id="termsModal">
+    <div class="modal legal-modal">
+      <button class="modal-close" data-close aria-label="Fechar">×</button>
+      <span class="eyebrow">CANAL 02</span>
+      <h2>Termos de Uso</h2>
+      <div class="legal-text">
+        <h3>1. Aceite</h3>
+        <p>Ao entrar no Eclipse, o membro concorda com estes termos e com as regras de convivência da comunidade.</p>
+        <h3>2. Conta pessoal</h3>
+        <p>O acesso é individual. Não é permitido compartilhar senha ou permitir a entrada de pessoas não aprovadas.</p>
+        <h3>3. Conteúdo</h3>
+        <p>Cada membro é responsável pelo que publica. Conteúdos ofensivos, ilegais, discriminatórios ou que violem a privacidade podem ser removidos.</p>
+        <h3>4. Fotos e vídeos</h3>
+        <p>Antes de publicar material sensível, o membro deve obter autorização das pessoas identificáveis.</p>
+        <h3>5. Sigilo</h3>
+        <p>Conteúdos internos não devem ser compartilhados fora da comunidade sem autorização.</p>
+        <h3>6. Moderação</h3>
+        <p>A dona e o subdono podem advertir, suspender ou remover usuários que descumpram as regras.</p>
+        <h3>7. Alterações</h3>
+        <p>Os termos podem ser atualizados. Mudanças importantes devem ser comunicadas aos membros.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast hidden" id="toast" role="status"></div>
+
+  <script src="app.js?v=5"></script>
+</body>
+</html>
